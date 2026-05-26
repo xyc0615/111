@@ -8,7 +8,6 @@
 #include "gpio.h"
 #include "Key.h"
 #include "semphr.h" //信号量相关的头文件
-
 #include <stdio.h>
 
 /*启动任务配置*/
@@ -36,10 +35,6 @@ void task2(void * pvParameters);
 #define TASK3_STACK 128
 #define TASK3_PRIORITY 4
 TaskHandle_t task3_handle;
-
-
-
-
 void task3(void * pvParameters);
 
 QueueHandle_t semphore_handle;
