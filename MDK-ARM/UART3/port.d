@@ -1,0 +1,12 @@
+uart3\port.o: ..\FreeRtos\portable\RVDS\ARM_CM3\port.c
+uart3\port.o: ../FreeRtos/include/FreeRTOS.h
+uart3\port.o: C:\Users\asus\Desktop\keil5\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+uart3\port.o: C:\Users\asus\Desktop\keil5\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+uart3\port.o: ../Core/Inc/FreeRTOSConfig.h
+uart3\port.o: ../FreeRtos/include/projdefs.h
+uart3\port.o: ../FreeRtos/include/portable.h
+uart3\port.o: ../FreeRtos/include/deprecated_definitions.h
+uart3\port.o: ../FreeRtos/portable/RVDS/ARM_CM3/portmacro.h
+uart3\port.o: ../FreeRtos/include/mpu_wrappers.h
+uart3\port.o: ../FreeRtos/include/task.h
+uart3\port.o: ../FreeRtos/include/list.h

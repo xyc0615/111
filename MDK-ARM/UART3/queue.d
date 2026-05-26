@@ -1,0 +1,15 @@
+uart3\queue.o: ..\FreeRtos\source\queue.c
+uart3\queue.o: C:\Users\asus\Desktop\keil5\keil5\ARM\ARMCC\Bin\..\include\stdlib.h
+uart3\queue.o: C:\Users\asus\Desktop\keil5\keil5\ARM\ARMCC\Bin\..\include\string.h
+uart3\queue.o: ../FreeRtos/include/FreeRTOS.h
+uart3\queue.o: C:\Users\asus\Desktop\keil5\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+uart3\queue.o: C:\Users\asus\Desktop\keil5\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+uart3\queue.o: ../Core/Inc/FreeRTOSConfig.h
+uart3\queue.o: ../FreeRtos/include/projdefs.h
+uart3\queue.o: ../FreeRtos/include/portable.h
+uart3\queue.o: ../FreeRtos/include/deprecated_definitions.h
+uart3\queue.o: ../FreeRtos/portable/RVDS/ARM_CM3/portmacro.h
+uart3\queue.o: ../FreeRtos/include/mpu_wrappers.h
+uart3\queue.o: ../FreeRtos/include/task.h
+uart3\queue.o: ../FreeRtos/include/list.h
+uart3\queue.o: ../FreeRtos/include/queue.h

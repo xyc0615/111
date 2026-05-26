@@ -1,0 +1,13 @@
+uart3\croutine.o: ..\FreeRtos\source\croutine.c
+uart3\croutine.o: ../FreeRtos/include/FreeRTOS.h
+uart3\croutine.o: C:\Users\asus\Desktop\keil5\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+uart3\croutine.o: C:\Users\asus\Desktop\keil5\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+uart3\croutine.o: ../Core/Inc/FreeRTOSConfig.h
+uart3\croutine.o: ../FreeRtos/include/projdefs.h
+uart3\croutine.o: ../FreeRtos/include/portable.h
+uart3\croutine.o: ../FreeRtos/include/deprecated_definitions.h
+uart3\croutine.o: ../FreeRtos/portable/RVDS/ARM_CM3/portmacro.h
+uart3\croutine.o: ../FreeRtos/include/mpu_wrappers.h
+uart3\croutine.o: ../FreeRtos/include/task.h
+uart3\croutine.o: ../FreeRtos/include/list.h
+uart3\croutine.o: ../FreeRtos/include/croutine.h

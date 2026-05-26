@@ -1,0 +1,15 @@
+uart3\event_groups.o: ..\FreeRtos\source\event_groups.c
+uart3\event_groups.o: C:\Users\asus\Desktop\keil5\keil5\ARM\ARMCC\Bin\..\include\stdlib.h
+uart3\event_groups.o: ../FreeRtos/include/FreeRTOS.h
+uart3\event_groups.o: C:\Users\asus\Desktop\keil5\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+uart3\event_groups.o: C:\Users\asus\Desktop\keil5\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+uart3\event_groups.o: ../Core/Inc/FreeRTOSConfig.h
+uart3\event_groups.o: ../FreeRtos/include/projdefs.h
+uart3\event_groups.o: ../FreeRtos/include/portable.h
+uart3\event_groups.o: ../FreeRtos/include/deprecated_definitions.h
+uart3\event_groups.o: ../FreeRtos/portable/RVDS/ARM_CM3/portmacro.h
+uart3\event_groups.o: ../FreeRtos/include/mpu_wrappers.h
+uart3\event_groups.o: ../FreeRtos/include/task.h
+uart3\event_groups.o: ../FreeRtos/include/list.h
+uart3\event_groups.o: ../FreeRtos/include/timers.h
+uart3\event_groups.o: ../FreeRtos/include/event_groups.h

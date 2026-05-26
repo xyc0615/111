@@ -1,0 +1,71 @@
+<html>
+<body>
+<pre>
+<h1>礦ision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: μVision V5.14.1
+Copyright (C) 2015 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: 123 asus, 123, LIC=VGXG8-37CC0-45XT5-GHVY9-MZ3PV-HYW1M
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.24.1
+Toolchain Path:  C:\Users\asus\Desktop\keil5\keil5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 5 (build 528)
+Assembler:       Armasm.exe V5.06 update 5 (build 528)
+Linker/Locator:  ArmLink.exe V5.06 update 5 (build 528)
+Library Manager: ArmAr.exe V5.06 update 5 (build 528)
+Hex Converter:   FromElf.exe V5.06 update 5 (build 528)
+CPU DLL:         SARMCM3.DLL V5.24.1
+Dialog DLL:      DCM.DLL V1.16.0.0
+Target DLL:      STLink\ST-LINKIII-KEIL_SWO.dll V3.0.1.0
+Dialog DLL:      TCM.DLL V1.32.0.0
+ 
+<h2>Project:</h2>
+C:\Users\asus\Desktop\FreeRTOS\课程\优先级翻转\MDK-ARM\UART3.uvprojx
+Project File Date:  04/27/2026
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 5 (build 528)', folder: 'C:\Users\asus\Desktop\keil5\keil5\ARM\ARMCC\Bin'
+Build target 'UART3'
+compiling FreeRtos_demo.c...
+..\Core\Src\FreeRtos_demo.c(133): warning:  #870-D: invalid multibyte character sequence
+          printf("Task2 鎵ц瀹屾垚涓�娆?.....\r\n");
+..\Core\Src\FreeRtos_demo.c: 1 warning, 0 errors
+compiling main.c...
+../Core/Src/main.c(171): warning:  #870-D: invalid multibyte character sequence
+                        printf("\r\n宸叉帴鏀跺埌OFF,LED宸插叧闂?!");
+../Core/Src/main.c: 1 warning, 0 errors
+compiling gpio.c...
+compiling usart.c...
+compiling stm32f1xx_it.c...
+compiling stm32f1xx_hal_msp.c...
+linking...
+UART3\UART3.axf: Warning: L6304W: Duplicate input file uart3\main_1.o ignored.
+UART3\UART3.axf: Warning: L6304W: Duplicate input file uart3\gpio_1.o ignored.
+UART3\UART3.axf: Warning: L6304W: Duplicate input file uart3\usart_1.o ignored.
+UART3\UART3.axf: Warning: L6304W: Duplicate input file uart3\stm32f1xx_it_1.o ignored.
+UART3\UART3.axf: Warning: L6304W: Duplicate input file uart3\stm32f1xx_hal_msp_1.o ignored.
+Program Size: Code=9580 RO-data=312 RW-data=136 ZI-data=18768  
+Finished: 0 information, 5 warning and 0 error messages.
+FromELF: creating hex file...
+"UART3\UART3.axf" - 0 Error(s), 7 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                http://www.keil.com/pack/ARM.CMSIS.5.0.1.pack
+                ARM::CMSIS:CORE:5.0.1
+                CMSIS (Cortex Microcontroller Software Interface Standard)
+   * Component: CORE Version: 5.0.1
+
+<h2>Collection of Component include folders:</h2>
+  C:\Users\asus\Desktop\FreeRTOS\课程\优先级翻转\MDK-ARM\RTE
+  C:\Users\asus\Desktop\keil5\keil5\ARM\PACK\ARM\CMSIS\5.0.1\CMSIS\Include
+  C:\Users\asus\Desktop\keil5\keil5\ARM\PACK\Keil\STM32F1xx_DFP\2.2.0\Device\Include
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE:5.0.1
+</pre>
+</body>
+</html>
