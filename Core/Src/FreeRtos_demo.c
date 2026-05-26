@@ -37,6 +37,9 @@ void task2(void * pvParameters);
 #define TASK3_PRIORITY 4
 TaskHandle_t task3_handle;
 
+
+
+
 void task3(void * pvParameters);
 
 QueueHandle_t semphore_handle;
